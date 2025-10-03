@@ -7,4 +7,4 @@ _[HU1]_
 4. Dentro de las subsecciones hay libros.
 5. Cada libro está caracterizado por unos datos de los cuales podríamos llegar a definir un identificador único.
 
-[Como identificar un libro de forma única](https://github.com/JJ/bucker.io/issues/14) Estos son los datos con los que podemos identificar los lirbos pero dejamos abierta la posibilidad a alguno más por el momento.
+[Como identificar un libro de forma única](https://github.com/JJ/bucker.io/issues/14) Estos son los datos con los que podemos identificar los libros pero dejamos abierta la posibilidad a alguno más por el momento.
